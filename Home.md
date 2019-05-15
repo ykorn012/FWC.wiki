@@ -53,5 +53,21 @@ Main 생각은 다음과 같다.. Global Health Check로써 VM은 아래와 같�
 
 
 
-       
+mape로 하면.. 10개 lot에 대해
+
+Process-1의 Dynamic Sampling
+Process-2에서 
+1) Process-1 10개 lot에 대해 MAPE가 50% 미만
+2) 1)을 반영한 Process-2가 비정상 (VM-R2R-Process-1 VM)이 Spec-out일 경우에
+   ==> Process-1 Dynamic Sampling 해라.
+   1)을 반영하지 않는 Process-2가 정상 (VM-R2R)
+   
+위에 대로 진행했을때 문제점 그래프와 반영했을 때 그래프를 보여준다.
+
+
+2) Process-2 R2R-VM-Process-1반영 결과 Spec-out일때
+3) 10개 lot에 대한 (Target - y) * f1 평균 +-3시그마
+
+VM의 결과 값이 +-3시그마????
+
 
