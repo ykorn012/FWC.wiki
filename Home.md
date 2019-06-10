@@ -79,3 +79,15 @@ Process-2에서
 4. MPE (Mean Percent Error)
 5. R-square
 
+왜 논문의 프로세스 흐름의 Figure를 보면 전공정의 Actual 값이 R2R에 들어가는가?
+==> VM2VM으로 활용될 수 있으며 [Fig.4], 모든 공정 실행에 VM 결과를 사용하게 되면, 다음은 APC 패러다임에서 
+    VM 결과를 이용한 Wafer 레벨의 R2R Controller 활성화 관점
+Khan 논문은 FD 모델을 활용하여 VM 모델 수립하여 예측하는 예제를 먼저 보여주고,그다음 R2R로 dEWMA를 반영하였다.
+첫번째 논문은 여기서 끝났고, 두번째 논문은 Processs-1 R2R 결과를 가지고 Process-2의 VM을 반영한다음 R2R은 VM결과를 활용하였다.
+1. Process-1의 VM 결과값을 Process-2의 VM으로 반영하는가? 아니다.
+2. 아님 Process-1 VM-R2R 결과 값을 Process-2의 VM으로 반영하는가? 맞다.
+
+1. 10개의 Lot 중 1개만이 Actual과 Predict의 오차를 계산한다. 그러면 나머지 9개는 무엇으로 채우는가? 
+   전 Lot 단위 학습한 모델로 FD 파라미터가 들어올 때, 예측하여 수행한다. 즉 10개는 예측 값이다.
+2. 9개의 Actual값은 실제 모르는가? 안다. 왜냐하면 시뮬레이션에서 실제 값을 계산하기 때문이다.
+   ==> 이 값을 가지고 Khan논문은 그래프 3개를 그리는 것이다.
